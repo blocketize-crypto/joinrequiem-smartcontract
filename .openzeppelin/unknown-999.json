@@ -1,0 +1,2401 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0x688d2BA5953AAeF3a93bF045F57d8fbF56c67A60",
+      "txHash": "0x57c31e7885c79440f690de19fd46ce7814cde26900a9f26d002425118a1adf01",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x237A7104709eE62f3CB5b3464ab1F5D09f600F55",
+      "txHash": "0x91a4d2706730391e2e15521b0996e51bb4241b6e70a02681d1011b6f1ada736e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x29FCdaea895365Cc22936A88b7A4A6A7b97e46a4",
+      "txHash": "0x1d237e617ffc0cba3fb29505528e7423e136c75f31496179610fe28795dccb95",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6eD7ebAF4c4dc12EB95405AD3B9E7a7AE6eB2677",
+      "txHash": "0xda31177e00de902702e92264a2958a1f8e94d22da74e8857292da04f92d666c3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x003028b771911B0eEAD949d7269C999F6df230BB",
+      "txHash": "0xc032ddd7fd5490ee5ffc4f5ce21f0788e8b01a0b07ec0c3dcdccd44405c18274",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6e717E3b6096f41B5Db75b732D4412A42E0197c3",
+      "txHash": "0x40932915124b59be19e2a503b91cd20016ee4b173fc5710f0f98146d713f7c7e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB72Bc142cB6cD7BDaB0D5c5BeEeDEB735dBaFB97",
+      "txHash": "0x95e1f9df6f8041d6f15231306af426e85663b6d6c166e3a714cb1a501133d2cc",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x831689E3BA1b21275b2217262EAE9EA945de710b",
+      "txHash": "0x493e20178ac024f46c6f8e96754a635258fc5e7bfe328ef7e76aeff5b4bfbb1e",
+      "kind": "transparent"
+    }
+  ],
+  "impls": {
+    "346015c687748f31d597ee5f53f3bc8729f64d750d4b0430e343721a4092d4d1": {
+      "address": "0x4D51E8D34F358C43eC501E55b9695eeB70e0678d",
+      "txHash": "0xe9a56a181a8991c17738ceeb48e13bbc561674bda8e4b49ed56028a4be9cdc55",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\introspection\\ERC165Upgradeable.sol:41"
+          },
+          {
+            "label": "_roles",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_mapping(t_bytes32,t_struct(RoleData)23_storage)",
+            "contract": "AccessControlUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\AccessControlUpgradeable.sol:57"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "AccessControlUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\AccessControlUpgradeable.sol:260"
+          },
+          {
+            "label": "contractMap",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_mapping(t_bytes32,t_address)",
+            "contract": "LetshypeConfig",
+            "src": "contracts\\LetshypeConfig.sol:19"
+          },
+          {
+            "label": "uintValueMap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "LetshypeConfig",
+            "src": "contracts\\LetshypeConfig.sol:23"
+          },
+          {
+            "label": "whitelistedFactories",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LetshypeConfig",
+            "src": "contracts\\LetshypeConfig.sol:27"
+          },
+          {
+            "label": "mHypeFeeValue",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_uint256",
+            "contract": "LetshypeConfig",
+            "src": "contracts\\LetshypeConfig.sol:29"
+          },
+          {
+            "label": "dexV2Pasued",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_bool",
+            "contract": "LetshypeConfig",
+            "src": "contracts\\LetshypeConfig.sol:32"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_address)": {
+            "label": "mapping(bytes32 => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)23_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_uint256)": {
+            "label": "mapping(bytes32 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)23_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "members",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "1b53b7273a173ce6c0b31e8b232497a5cb3f96eb4d87c4b8e08861958af254be": {
+      "address": "0x4Ee4Ff83b03BbE3D3cd4cA987a82948Bf1D47d53",
+      "txHash": "0x15efe942e2c113f1460f4cf89e106204e6d00e7fddc7d37696d006f6d784c6ed",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 2,
+            "slot": "0",
+            "type": "t_contract(ILetshypeConfig)5626",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:16"
+          },
+          {
+            "label": "tradingFeeInfos",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_struct(FeeInfo)8001_storage)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:19"
+          },
+          {
+            "label": "poolCreationFeeInfos",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_struct(FeeInfo)8001_storage)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:20"
+          },
+          {
+            "label": "tokenCreatorFee",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:22"
+          },
+          {
+            "label": "totalTradingFee",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:23"
+          },
+          {
+            "label": "totalPoolCreationFee",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:24"
+          },
+          {
+            "label": "maxCreatorBuyAmountPercentage",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:27"
+          },
+          {
+            "label": "curveCalculators",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_uint8,t_address)",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:30"
+          },
+          {
+            "label": "memeDepositTokenInfo",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_uint8,t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage))",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:34"
+          },
+          {
+            "label": "allDepositTokens",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:37"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(FeeInfo)8001_storage)dyn_storage": {
+            "label": "struct ILaunchpadStorage.FeeInfo[]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILetshypeConfig)5626": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage)": {
+            "label": "mapping(address => struct ILaunchpadStorage.MemeDepositTokenInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint8,t_address)": {
+            "label": "mapping(uint8 => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint8,t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage))": {
+            "label": "mapping(uint8 => mapping(address => struct ILaunchpadStorage.MemeDepositTokenInfo))",
+            "numberOfBytes": "32"
+          },
+          "t_struct(FeeInfo)8001_storage": {
+            "label": "struct ILaunchpadStorage.FeeInfo",
+            "members": [
+              {
+                "label": "feePercent",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "feeDestination",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(MemeDepositTokenInfo)8017_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "da19eb498d20c1ea4b6b7236333f9f0ea6b106b41757c825209255ac3e630773": {
+      "address": "0x86eA01cE38E50Cc346b674c19D8b5efD05c3282E",
+      "txHash": "0x8d4af346343f046e7f5280082c16aba89a95204e4d1e9480c9581b4dee270c67",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpadStorage",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILaunchpadStorage)8236",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:32"
+          },
+          {
+            "label": "wNative",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(IWHYPE)8582",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:35"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_contract(ILetshypeConfig)5626",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:37"
+          },
+          {
+            "label": "launches",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_address,t_struct(LaunchInfo)8304_storage)",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:40"
+          },
+          {
+            "label": "allLaunches",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILaunchpadStorage)8236": {
+            "label": "contract ILaunchpadStorage",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeConfig)5626": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IWHYPE)8582": {
+            "label": "contract IWHYPE",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Tags)8253": {
+            "label": "enum ILetshypeLaunchpad.Tags",
+            "members": [
+              "Meme",
+              "AI",
+              "Defi",
+              "Games",
+              "Infra",
+              "DeSci",
+              "Social",
+              "Depin",
+              "Charity",
+              "Others"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(LaunchInfo)8304_storage)": {
+            "label": "mapping(address => struct ILetshypeLaunchpad.LaunchInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(LaunchInfo)8304_storage": {
+            "label": "struct ILetshypeLaunchpad.LaunchInfo",
+            "members": [
+              {
+                "label": "memeToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "memeTokenCreator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "depositTokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "launchTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "depositTokenAmountRaised",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "soldMemeTokenAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "curveType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "depositTokenInfo",
+                "type": "t_struct(MemeDepositTokenInfo)8017_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "curveCalculator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "15"
+              },
+              {
+                "label": "tags",
+                "type": "t_enum(Tags)8253",
+                "offset": 20,
+                "slot": "15"
+              },
+              {
+                "label": "tokenURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "16"
+              }
+            ],
+            "numberOfBytes": "544"
+          },
+          "t_struct(MemeDepositTokenInfo)8017_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "4ea5f87d1831c55c20f466df265adc36046ab1f8b7166aaeba82da1d0281ab5b": {
+      "address": "0xbE21A4cFFaecE6DD14c87eaf0bE8FcB60dA4BEE0",
+      "txHash": "0xb75c68a83bc5b6a8aafaf7add649fffadb1f191af69223079ced140ff4f8af97",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 2,
+            "slot": "0",
+            "type": "t_contract(ILetshypeConfig)5626",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:16"
+          },
+          {
+            "label": "tradingFeeInfos",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_struct(FeeInfo)8001_storage)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:19"
+          },
+          {
+            "label": "poolCreationFeeInfos",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_struct(FeeInfo)8001_storage)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:20"
+          },
+          {
+            "label": "tokenCreatorFee",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:22"
+          },
+          {
+            "label": "totalTradingFee",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:23"
+          },
+          {
+            "label": "totalPoolCreationFee",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:24"
+          },
+          {
+            "label": "maxCreatorBuyAmountPercentage",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_uint256",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:27"
+          },
+          {
+            "label": "curveCalculators",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_uint8,t_address)",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:30"
+          },
+          {
+            "label": "memeDepositTokenInfo",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_uint8,t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage))",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:34"
+          },
+          {
+            "label": "allDepositTokens",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LaunchpadStorage",
+            "src": "contracts\\launchpad\\LaunchpadStorage.sol:37"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(FeeInfo)8001_storage)dyn_storage": {
+            "label": "struct ILaunchpadStorage.FeeInfo[]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILetshypeConfig)5626": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage)": {
+            "label": "mapping(address => struct ILaunchpadStorage.MemeDepositTokenInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint8,t_address)": {
+            "label": "mapping(uint8 => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint8,t_mapping(t_address,t_struct(MemeDepositTokenInfo)8017_storage))": {
+            "label": "mapping(uint8 => mapping(address => struct ILaunchpadStorage.MemeDepositTokenInfo))",
+            "numberOfBytes": "32"
+          },
+          "t_struct(FeeInfo)8001_storage": {
+            "label": "struct ILaunchpadStorage.FeeInfo",
+            "members": [
+              {
+                "label": "feePercent",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "feeDestination",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(MemeDepositTokenInfo)8017_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "27e7e8956dd66d2faaf657cf9fd7a56b909087a74a79225e315a4ae1d3191043": {
+      "address": "0x2cfD103bA7B0E78899551374ee30b2a8E4AFCD31",
+      "txHash": "0x0c87531c45ec3387c34fa7655ba37ec2614839f6f76ec24cef684240b7f5bf08",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpadStorage",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILaunchpadStorage)8236",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:32"
+          },
+          {
+            "label": "wNative",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(IWHYPE)8582",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:35"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_contract(ILetshypeConfig)5626",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:37"
+          },
+          {
+            "label": "launches",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_address,t_struct(LaunchInfo)8304_storage)",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:40"
+          },
+          {
+            "label": "allLaunches",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILaunchpadStorage)8236": {
+            "label": "contract ILaunchpadStorage",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeConfig)5626": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IWHYPE)8582": {
+            "label": "contract IWHYPE",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Tags)8253": {
+            "label": "enum ILetshypeLaunchpad.Tags",
+            "members": [
+              "Meme",
+              "AI",
+              "Defi",
+              "Games",
+              "Infra",
+              "DeSci",
+              "Social",
+              "Depin",
+              "Charity",
+              "Others"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(LaunchInfo)8304_storage)": {
+            "label": "mapping(address => struct ILetshypeLaunchpad.LaunchInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(LaunchInfo)8304_storage": {
+            "label": "struct ILetshypeLaunchpad.LaunchInfo",
+            "members": [
+              {
+                "label": "memeToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "memeTokenCreator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "depositTokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "launchTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "depositTokenAmountRaised",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "soldMemeTokenAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "curveType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "depositTokenInfo",
+                "type": "t_struct(MemeDepositTokenInfo)8017_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "curveCalculator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "15"
+              },
+              {
+                "label": "tags",
+                "type": "t_enum(Tags)8253",
+                "offset": 20,
+                "slot": "15"
+              },
+              {
+                "label": "tokenURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "16"
+              }
+            ],
+            "numberOfBytes": "544"
+          },
+          "t_struct(MemeDepositTokenInfo)8017_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "e2d5302f0e29cd727a507100a544a6dd109530797da0be1d86e2282b66c46290": {
+      "address": "0xe7C80DEd8C1B6Ce85f687fd49Ca7fcbe14f50E7f",
+      "txHash": "0xbd963d0bbfae2013613d17e3003ceda854e3f0441caf90df55a42074fd95ac0f",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpadStorage",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILaunchpadStorage)4221",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:32"
+          },
+          {
+            "label": "wNative",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(IWHYPE)4567",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:35"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_contract(ILetshypeConfig)2661",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:37"
+          },
+          {
+            "label": "launches",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_address,t_struct(LaunchInfo)4289_storage)",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:40"
+          },
+          {
+            "label": "allLaunches",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILaunchpadStorage)4221": {
+            "label": "contract ILaunchpadStorage",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeConfig)2661": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IWHYPE)4567": {
+            "label": "contract IWHYPE",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Tags)4238": {
+            "label": "enum ILetshypeLaunchpad.Tags",
+            "members": [
+              "Meme",
+              "AI",
+              "Defi",
+              "Games",
+              "Infra",
+              "DeSci",
+              "Social",
+              "Depin",
+              "Charity",
+              "Others"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(LaunchInfo)4289_storage)": {
+            "label": "mapping(address => struct ILetshypeLaunchpad.LaunchInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(LaunchInfo)4289_storage": {
+            "label": "struct ILetshypeLaunchpad.LaunchInfo",
+            "members": [
+              {
+                "label": "memeToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "memeTokenCreator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "depositTokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "launchTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "depositTokenAmountRaised",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "soldMemeTokenAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "curveType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "depositTokenInfo",
+                "type": "t_struct(MemeDepositTokenInfo)4002_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "curveCalculator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "15"
+              },
+              {
+                "label": "tags",
+                "type": "t_enum(Tags)4238",
+                "offset": 20,
+                "slot": "15"
+              },
+              {
+                "label": "tokenURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "16"
+              }
+            ],
+            "numberOfBytes": "544"
+          },
+          "t_struct(MemeDepositTokenInfo)4002_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "d56692e850b6a02b20748bbbad46b1fa8e4f8d3fdb22b434e7e3a11baf9c7b7c": {
+      "address": "0xC343B0bE485726127bd50f5DCF81dA09dD87e1Db",
+      "txHash": "0x5398679df1b282c0edaba4d509b4f2c17728ed38c0b194d0f22ed772186a54d3",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpadStorage",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILaunchpadStorage)6346",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:32"
+          },
+          {
+            "label": "wNative",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(IWHYPE)6692",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:35"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_contract(ILetshypeConfig)3696",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:37"
+          },
+          {
+            "label": "launches",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_address,t_struct(LaunchInfo)6414_storage)",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:40"
+          },
+          {
+            "label": "allLaunches",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILaunchpadStorage)6346": {
+            "label": "contract ILaunchpadStorage",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeConfig)3696": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IWHYPE)6692": {
+            "label": "contract IWHYPE",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Tags)6363": {
+            "label": "enum ILetshypeLaunchpad.Tags",
+            "members": [
+              "Meme",
+              "AI",
+              "Defi",
+              "Games",
+              "Infra",
+              "DeSci",
+              "Social",
+              "Depin",
+              "Charity",
+              "Others"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(LaunchInfo)6414_storage)": {
+            "label": "mapping(address => struct ILetshypeLaunchpad.LaunchInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(LaunchInfo)6414_storage": {
+            "label": "struct ILetshypeLaunchpad.LaunchInfo",
+            "members": [
+              {
+                "label": "memeToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "memeTokenCreator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "depositTokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "launchTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "depositTokenAmountRaised",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "soldMemeTokenAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "curveType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "depositTokenInfo",
+                "type": "t_struct(MemeDepositTokenInfo)6127_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "curveCalculator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "15"
+              },
+              {
+                "label": "tags",
+                "type": "t_enum(Tags)6363",
+                "offset": 20,
+                "slot": "15"
+              },
+              {
+                "label": "tokenURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "16"
+              }
+            ],
+            "numberOfBytes": "544"
+          },
+          "t_struct(MemeDepositTokenInfo)6127_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "a0cd0db4b62c6e062e77393351f7929645d72476120921cccf52e7b87894e9a3": {
+      "address": "0xe6638F792E25981980936cD7c40c9e36d56E96A8",
+      "txHash": "0xff190f6674939565e5c414baff973237a8940187b64fac8fa59975cba3e49d69",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpadStorage",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILaunchpadStorage)6346",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:32"
+          },
+          {
+            "label": "wNative",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(IWHYPE)6692",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:35"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_contract(ILetshypeConfig)3696",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:37"
+          },
+          {
+            "label": "launches",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_address,t_struct(LaunchInfo)6414_storage)",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:40"
+          },
+          {
+            "label": "allLaunches",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "LetshypeLaunchpad",
+            "src": "contracts\\launchpad\\LetshypeLaunchpad.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILaunchpadStorage)6346": {
+            "label": "contract ILaunchpadStorage",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeConfig)3696": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IWHYPE)6692": {
+            "label": "contract IWHYPE",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Tags)6363": {
+            "label": "enum ILetshypeLaunchpad.Tags",
+            "members": [
+              "Meme",
+              "AI",
+              "Defi",
+              "Games",
+              "Infra",
+              "DeSci",
+              "Social",
+              "Depin",
+              "Charity",
+              "Others"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(LaunchInfo)6414_storage)": {
+            "label": "mapping(address => struct ILetshypeLaunchpad.LaunchInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(LaunchInfo)6414_storage": {
+            "label": "struct ILetshypeLaunchpad.LaunchInfo",
+            "members": [
+              {
+                "label": "memeToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "memeTokenCreator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "depositTokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "launchTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "depositTokenAmountRaised",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "soldMemeTokenAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "curveType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "depositTokenInfo",
+                "type": "t_struct(MemeDepositTokenInfo)6127_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "curveCalculator",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "15"
+              },
+              {
+                "label": "tags",
+                "type": "t_enum(Tags)6363",
+                "offset": 20,
+                "slot": "15"
+              },
+              {
+                "label": "tokenURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "16"
+              }
+            ],
+            "numberOfBytes": "544"
+          },
+          "t_struct(MemeDepositTokenInfo)6127_storage": {
+            "label": "struct ILaunchpadStorage.MemeDepositTokenInfo",
+            "members": [
+              {
+                "label": "depositTokenAmountTarget",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "initialMemeTokenPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "coefficient",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "bondingCurveMemeTokenSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "initialX",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "initialY",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "isSupported",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "98bab781ccffd72ac6bc6f406e83b0a1fdcb5a422ec4db9220559bd3aaaa0bc5": {
+      "address": "0xF13D0849656d57a90F97CD7Ca7cC64CF0CbC435B",
+      "txHash": "0x814f519380177452a5bc04e8c2071b5d39239416b522c092516ebd017fe1775d",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpad",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILetshypeLaunchpad)2040",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:19"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(ILetshypeConfig)1018",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:22"
+          },
+          {
+            "label": "boostPricingUSD",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:26"
+          },
+          {
+            "label": "boostDuration",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:27"
+          }
+        ],
+        "types": {
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILetshypeConfig)1018": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeLaunchpad)2040": {
+            "label": "contract ILetshypeLaunchpad",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "26fce18842d6f84e277734be0dbd8bb3947c42a886676cfd6caec58e0e125371": {
+      "address": "0xf0534b54Be2dC38938CEf7a5d55065e88517E8D4",
+      "txHash": "0xd814877b19693f6ff8f74ac2f1ef27e6b0411bb0e1e41394fb007730cdf8a3a7",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "_status",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:38"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "ReentrancyGuardUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\ReentrancyGuardUpgradeable.sol:88"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:40"
+          },
+          {
+            "label": "_paused",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_bool",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:29"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "PausableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\security\\PausableUpgradeable.sol:116"
+          },
+          {
+            "label": "launchpad",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_contract(ILetshypeLaunchpad)2036",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:19"
+          },
+          {
+            "label": "letshypeConfig",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_contract(ILetshypeConfig)1018",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:22"
+          },
+          {
+            "label": "boostPricing",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:26"
+          },
+          {
+            "label": "boostDuration",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "BoostPurchase",
+            "src": "contracts\\launchpad\\BoostPurchase.sol:27"
+          }
+        ],
+        "types": {
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(ILetshypeConfig)1018": {
+            "label": "contract ILetshypeConfig",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ILetshypeLaunchpad)2036": {
+            "label": "contract ILetshypeLaunchpad",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    }
+  }
+}
